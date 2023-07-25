@@ -5,6 +5,7 @@ Welcome to my page
 2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
 3. [My topic subtitle](#this-is-a-place-for-heading-three-to-link-to)
 4. [My topic subtitle](#this-is-a-place-for-heading-four-to-link-to)
+5. [My topic subtitle](#this-is-a-place-for-heading-five-to-link-to)
 
 
 | **Information type** | **Description** |
@@ -27,3 +28,6 @@ Welcome to my page
 
 #### Heading 4
 ###### This is a place for heading four to link to!
+
+##### Heading 5
+###### This is a place for heading five to link to!
