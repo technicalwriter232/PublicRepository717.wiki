@@ -3,6 +3,9 @@ Welcome to my page
 #TableofContents
 1. [My Topic Title](#Heading-1)
 2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
+3. [My topic subtitle](#this-is-a-place-for-heading-three-to-link-to)
+4. [My topic subtitle](#this-is-a-place-for-heading-four-to-link-to)
+
 
 | **Information type** | **Description** |
  --- | ---
@@ -18,3 +21,9 @@ Welcome to my page
 ## Heading 2
 
 ### This is a long title for a place to link to!
+
+### Heading 3
+##### This is a place for heading three to link to!
+
+#### Heading 4
+###### This is a place for heading four to link to!
