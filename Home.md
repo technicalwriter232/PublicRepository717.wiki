@@ -1,8 +1,10 @@
+# How to send a PDF using the CamScanner app
+
 # Table of Contents
-1. [My Topic Title](#Heading-1)
-2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
-3. [My topic subtitle](#this-is-a-place-for-heading-three-to-link-to)
-4. [My topic subtitle](#this-is-a-place-for-heading-four-to-link-to)
+1. [What is Camscanner?](#Heading-1)
+2. [How to set up the app](#this-is-a-long-title-for-a-place-to-link-to)
+3. [How to capture a PDF](#this-is-a-place-for-heading-three-to-link-to)
+4. [How to select which method to deliver the PDF](#this-is-a-place-for-heading-four-to-link-to)
 5. [My topic subtitle](#this-is-a-place-for-heading-five-to-link-to)
 
 
