@@ -1,4 +1,4 @@
-# How to send a PDF using the CamScanner app
+# How to send a PDF using the CamScanner app on iPhone
 
 # Table of Contents
 1. [What is Camscanner?](#Heading-1)
@@ -27,26 +27,8 @@ The app will start downloading and installing. Once the app is installed, you ca
 
 ![](https://github.com/technicalwriter232/PublicRepository717/blob/main/CamScanner%20Download%20Iphone.%20resized.jpg)
 
-## How to Download the CamScanner App from Android?
-1. Open the Google Play Store app on your Android device.
-2. Tap on the "Search" tab.
-3. Type "CamScanner" in the search bar.
-4. Tap on the "CamScanner" app icon.
-5. Tap on the "Install" button.
-
-The app will start downloading and installing. Once the app is installed, you can open it and start scanning documents.
-
-
-
-
-
-#### Here are the links to the CamScanner app for Android and iOS:
-
-* CamScanner for Android: https://play.google.com/store/apps/details?id=com.intsig.camscanner&hl=en_US&gl=US
+#### Here are the links to the CamScanner app for iOS:
 * CamScanner for iOS: https://apps.apple.com/us/app/camscanner-pdf-scanner-app/id388627783
-
-
-
 
 
 ## How to scan documents?
@@ -124,17 +106,3 @@ _In this section provide a brief summary of the reference information plan to pr
 _Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
 
 
-## Heading 2
-
-### This is a long title for a place to link to!
-
-### Heading 3
-##### This is a place for heading three to link to!
-
-#### Heading 4
-###### This is a place for heading four to link to!
-
-##### Heading 5
-###### This is a place for heading five to link to!
-
-![rufous-5111260_640](https://github.com/technicalwriter232/PublicRepository717/assets/140444765/7975261d-651e-40e6-8a14-3cd0b810a84e?width=5%)
