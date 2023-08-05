@@ -23,8 +23,9 @@ After reading this document, you will know how to scan paper documents and send 
 5. Tap on the "Get" button.
 6. Enter your Apple ID password and tap on the "Install" button.
 
-
 The app will start downloading and installing. Once the app is installed, you can open it and start scanning documents.
+
+![](https://github.com/technicalwriter232/PublicRepository717/blob/main/CamScanner%20Download%20Iphone.%20resized.jpg)
 
 ## How to Download the CamScanner App from Android?
 1. Open the Google Play Store app on your Android device.
