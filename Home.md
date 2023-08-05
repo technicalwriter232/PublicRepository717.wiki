@@ -13,7 +13,7 @@ CamScanner is a mobile app that turns your smartphone into a portable scanner. I
 
 After reading this document, you will know how to scan paper documents and send them in PDF format.
 
-![](https://github.com/technicalwriter232/PublicRepository717/blob/main/Camscanner%20home%20page.jpg?)
+![](https://github.com/technicalwriter232/PublicRepository717/blob/main/Camscanner%20home%20page%20resized.jpg)
 
 ## How to Download the CamScanner App from iPhone?
 1. Open the App Store app on your iPhone.
@@ -48,9 +48,31 @@ The app will start downloading and installing. Once the app is installed, you ca
 
 
 
-## How to send a PDF using CamScanner
-1. Test test 
-2. Test test
+## How to scan documents?
+1. Open the CamScanner app on your phone or tablet.
+2. Tap on the Scan button.
+3. Place the document you want to scan in the center of the camera view.
+4. Tap on the Shutter button to take a picture of the document.
+5. CamScanner will automatically crop and enhance the image.
+6. If you are satisfied with the scan, tap on the Save button.
+7. You can then rename the scan, add a watermark, or share it.
+
+Here are some additional tips:
+
+* If you want to scan multiple pages, you can do so by tapping on the + button after you have taken a picture of the first page.
+* You can also use the flash to improve the quality of your scans in low-light conditions.
+* If you want to scan a document that is not flat, you can use the Auto-Crop feature to help CamScanner automatically crop the image.
+
+Here are some of the features of CamScanner that you can use to improve the quality of your scans:
+
+Auto-Crop: This feature automatically crops the image to remove any blank space around the document.
+Enhance: This feature enhances the image by adjusting the brightness, contrast, and color.
+Watermark: You can add a watermark to your scans to protect your copyright.
+Share: You can share your scans with others by email, text message, or social media.
+
+
+
+
 
 
 
