@@ -16,15 +16,20 @@
 
 
 
-# What is Cam Scanner
+# What is CamScanner
 
+CamScanner is a mobile app that turns your smartphone into a portable scanner. It allows you to scan documents, receipts, whiteboards, and other paper documents and save them as PDF or JPG files. CamScanner also has a number of features that make it a powerful tool for document management, such as OCR (optical character recognition), image editing, and cloud storage.
 
+After reading this document, you will know how to scan paper documents and send them in PDF format.
 
-Information type | Description
--- | --
-Concept | Use it to provide conceptual information, answering the question "What is this?"
-Task | Use it to provide instructional information, answering the question "How to do this?"
-Reference | Use it to provide additional information, such as a table with reference values, or additional information
+![](https://github.com/technicalwriter232/PublicRepository717/blob/main/Camscanner%20home%20page.jpg?)
+
+### Detailed Overview
+Product X Provides: 
+- feature 1
+- feature 2
+### Example
+You can use it to...
 
 ## Concept
 ### Summary
@@ -67,4 +72,4 @@ _Choose an appropriate heading for your reference information, then list it. Oft
 ##### Heading 5
 ###### This is a place for heading five to link to!
 
-![rufous-5111260_640](https://github.com/technicalwriter232/PublicRepository717/assets/140444765/7975261d-651e-40e6-8a14-3cd0b810a84e)
+![rufous-5111260_640](https://github.com/technicalwriter232/PublicRepository717/assets/140444765/7975261d-651e-40e6-8a14-3cd0b810a84e?width=5%)
