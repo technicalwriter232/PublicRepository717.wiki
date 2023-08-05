@@ -2,19 +2,10 @@
 
 # Table of Contents
 1. [What is Camscanner?](#Heading-1)
-2. [How to set up the app](#this-is-a-long-title-for-a-place-to-link-to)
+2. [How to download the CamScanner App?](#this-is-a-long-title-for-a-place-to-link-to)
 3. [How to capture a PDF](#this-is-a-place-for-heading-three-to-link-to)
 4. [How to select which method to deliver the PDF](#this-is-a-place-for-heading-four-to-link-to)
 5. [My topic subtitle](#this-is-a-place-for-heading-five-to-link-to)
-
-
-| **Information type** | **Description** |
- --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
-
-
 
 # What is CamScanner
 
@@ -24,12 +15,45 @@ After reading this document, you will know how to scan paper documents and send 
 
 ![](https://github.com/technicalwriter232/PublicRepository717/blob/main/Camscanner%20home%20page.jpg?)
 
-### Detailed Overview
-Product X Provides: 
-- feature 1
-- feature 2
-### Example
-You can use it to...
+## How to Download the CamScanner App?
+1. Go to the CamScanner website: https://www.camscanner.com/.
+2. Click on the "Download" button.
+3. Select your device type (Android or iOS).
+4. Follow the on-screen instructions to download and install the app.
+
+#### Here are the links to the CamScanner app for Android and iOS:
+
+* CamScanner for Android: https://play.google.com/store/apps/details?id=com.intsig.camscanner&hl=en_US&gl=US
+* CamScanner for iOS: https://apps.apple.com/us/app/camscanner-pdf-scanner-app/id388627783
+
+
+
+
+
+## How to send a PDF using CamScanner
+1. Test test 
+2. Test test
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Concept
 ### Summary
