@@ -13,8 +13,6 @@ CamScanner is a mobile app that turns your smartphone into a portable scanner. I
 
 After reading this document, you will know how to scan paper documents and send them in PDF format.
 
-![](https://github.com/technicalwriter232/PublicRepository717/blob/main/Camscanner%20home%20page%20resized.jpg)
-
 ## How to Download the CamScanner App from iPhone?
 1. Open the App Store app on your iPhone.
 2. Tap on the "Search" tab.
