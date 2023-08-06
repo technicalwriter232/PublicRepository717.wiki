@@ -1,5 +1,6 @@
 <img src="https://github.com/technicalwriter232/PublicRepository717/blob/main/IMG_0198.jpeg" width="100" />
-![](https://github.com/technicalwriter232/PublicRepository717/blob/main/IMG_0198.jpeg =100x30)
+<img src="https://github.com/technicalwriter232/PublicRepository717/blob/main/IMG_0198.jpeg" width="200" />
+<img src="https://github.com/technicalwriter232/PublicRepository717/blob/main/IMG_0198.jpeg" width="300" />
 
 # How to send a PDF from CamScanner on iPhone
 
