@@ -1,3 +1,6 @@
+<img src="https://github.com/technicalwriter232/PublicRepository717/blob/main/IMG_0198.jpeg" width="800" />
+<img src="https://github.com/technicalwriter232/PublicRepository717/blob/main/IMG_0198.jpeg" width="100" />
+
 # How to send a PDF from CamScanner on iPhone
 
 # Table of Contents
@@ -67,7 +70,7 @@ Share: You can share your scans with others by email, text message, or social me
 3. Scan the document you want to send.
 4. Once the scan is complete, tap on the PDF button in the bottom left corner.
 
-<img src="https://github.com/technicalwriter232/PublicRepository717/blob/main/IMG_0198.jpeg" width="700" height="120"/>
+<img src="https://github.com/technicalwriter232/PublicRepository717/blob/main/IMG_0198.jpeg" width="800" />
 
 5. Tap on the Share button.
 
