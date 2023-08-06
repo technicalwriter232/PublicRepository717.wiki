@@ -17,13 +17,14 @@ After reading this document, you will know how to scan paper documents and send 
 1. Open the App Store app on your iPhone.
 2. Tap on the "Search" tab.
 3. Type "CamScanner" in the search bar.
+
+![](https://github.com/technicalwriter232/PublicRepository717/blob/main/CamScanner%20Download%20Iphone.%20resized.jpg)
+
 4. Tap on the "CamScanner" app icon.
 5. Tap on the "Get" button.
 6. Enter your Apple ID password and tap on the "Install" button.
 
 The app will start downloading and installing. Once the app is installed, you can open it and start scanning documents.
-
-![](https://github.com/technicalwriter232/PublicRepository717/blob/main/CamScanner%20Download%20Iphone.%20resized.jpg)
 
 #### Here are the links to the CamScanner app for iOS:
 * CamScanner for iOS: https://apps.apple.com/us/app/camscanner-pdf-scanner-app/id388627783
