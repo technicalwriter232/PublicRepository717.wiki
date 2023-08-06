@@ -39,6 +39,10 @@ The app will start downloading and installing. Once the app is installed, you ca
 
 2. Tap on the Scan button.
 3. Place the document you want to scan in the center of the camera view.
+
+![](https://github.com/technicalwriter232/PublicRepository717/blob/main/Need%20to%20backup%20paper%20documents.jpeg)
+
+
 4. Tap on the Shutter button to take a picture of the document.
 5. CamScanner will automatically crop and enhance the image.
 6. If you are satisfied with the scan, tap on the Save button.
