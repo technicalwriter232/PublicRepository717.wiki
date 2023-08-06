@@ -32,6 +32,11 @@ The app will start downloading and installing. Once the app is installed, you ca
 
 ## How to scan documents?
 1. Open the CamScanner app on your phone or tablet.
+
+
+![](https://github.com/technicalwriter232/PublicRepository717/blob/main/Camscanner%20home%20page%20resized.jpg)
+
+
 2. Tap on the Scan button.
 3. Place the document you want to scan in the center of the camera view.
 4. Tap on the Shutter button to take a picture of the document.
