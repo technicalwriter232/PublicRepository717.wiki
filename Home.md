@@ -71,6 +71,9 @@ Share: You can share your scans with others by email, text message, or social me
 
 
 5. Tap on the Share button.
+
+![](https://github.com/technicalwriter232/PublicRepository717/blob/main/IMG_0197.jpeg)
+
 6. Choose the app you want to use to send the PDF.
 7. Enter the recipient's information and tap on the Send button.
 
