@@ -45,10 +45,6 @@ The app will start downloading and installing. Once the app is installed, you ca
 
 4. Tap on the Shutter button to take a picture of the document.
 5. CamScanner will automatically crop and enhance the image.
-
-![](https://github.com/technicalwriter232/PublicRepository717/blob/main/IMG_0195.jpeg)
-
-
 6. If you are satisfied with the scan, tap on the Save button.
 7. You can then rename the scan, add a watermark, or share it.
 
@@ -69,7 +65,11 @@ Share: You can share your scans with others by email, text message, or social me
 1. Open the CamScanner app on your phone or tablet.
 2. Tap on the Scan button.
 3. Scan the document you want to send.
-4. Once the scan is complete, tap on the PDF button in the top right corner.
+4. Once the scan is complete, tap on the PDF button in the bottom left corner.
+
+![](https://github.com/technicalwriter232/PublicRepository717/blob/main/IMG_0198.jpeg)
+
+
 5. Tap on the Share button.
 6. Choose the app you want to use to send the PDF.
 7. Enter the recipient's information and tap on the Send button.
