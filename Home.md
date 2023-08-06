@@ -18,7 +18,8 @@ After reading this document, you will know how to scan paper documents and send 
 2. Tap on the "Search" tab.
 3. Type "CamScanner" in the search bar.
 
-<img src="https://github.com/technicalwriter232/PublicRepository717/blob/main/CamScanner%20Download%20Iphone.%20resized.jpg" width="288"/>
+<img src="https://github.com/technicalwriter232/PublicRepository717/blob/main/Need%20to%20backup%20paper%20documents.jpeg" width="288" />
+
 
 4. Tap on the "CamScanner" app icon.
 5. Tap on the "Get" button.
